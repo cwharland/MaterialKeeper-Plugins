@@ -3,7 +3,7 @@
     "Author": "cwharland",
     "Name": "MaterialKeeper",
     "InternalName": "MaterialKeeper",
-    "AssemblyVersion": "0.6.8.0",
+    "AssemblyVersion": "0.6.9.0",
     "Description": "Analyze inventory, protection, vendor value, and Market Board opportunities.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/cwharland/MaterialKeeper-Plugins",
@@ -19,8 +19,8 @@
     "LoadPriority": 0,
     "Punchline": "Inventory economics and liquidation planning.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.8/MaterialKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.8/MaterialKeeper.zip",
-    "Changelog": "Price retainer stock after discovery and fill quote gaps with in-game observations, home-world history, or data-center data."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.9/MaterialKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.9/MaterialKeeper.zip",
+    "Changelog": "Review one shared sale plan across bags and scanned retainers. Batches open the required inventory or sale list, and sweeps retry unusable cached market prices."
   }
 ]
