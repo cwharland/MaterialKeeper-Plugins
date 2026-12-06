@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.4.2 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.5.0 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,7 +14,7 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.4.2/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.5.0/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
@@ -31,3 +31,5 @@ With retainer storage open, **Plan → Retainer vendor sale** can sell one recom
 Use the gear in the main window for Settings. **Scan Only** reuses cached market quotes. **Market → Refresh Prices** requests new quotes. **Inventory → Protected only** shows protected items.
 
 **Inventory** and **Plan** default to market items first in green, vendor items next in orange, and other decisions in gray. Use **Sort by** to change the order.
+
+Enable **Retainer batches** in Settings. Open and scan the target retainer’s inventory for sales and transfers, or its sale list for Market Board actions. Choose a mode under **Plan → Run a batch**, review the selected stacks, and click the action once to start. Each step is verified before the next one runs.
