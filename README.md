@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.3.0 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.4.0 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,7 +14,7 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.3.0/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.4.0/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
@@ -24,4 +24,6 @@ Dalamud opens a separate MaterialKeeper Settings window. At a standard NPC shop,
 
 To try assisted retainer withdrawal, enable it in Settings, scan an open retainer, and choose a recommended full stack under **Plan → Assisted retainer withdrawal**. Each withdrawal requires confirmation.
 
-To try an assisted NPC sale, enable **Experimental single-stack NPC sales**, open a standard NPC shop, and scan. Under **Plan → NPC vendor sale**, choose one recommended full stack and select **Send Sale to NPC Shop**. Review any confirmation in the game.
+To try an assisted NPC sale, enable **Experimental single-stack vendor sales**, open a standard NPC shop, and scan. Under **Plan → NPC vendor sale**, choose one recommended full stack and select **Send Sale to NPC Shop**. Review any confirmation in the game.
+
+With retainer storage open, **Plan → Retainer vendor sale** can sell one recommended full stack from your bags or the selected retainer’s storage.
