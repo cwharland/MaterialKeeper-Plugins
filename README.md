@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.0 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.1 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,13 +14,13 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.0/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.1/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
 Run **Scan Only** to inspect your player bags. To scan retainer storage or existing listings, open the corresponding retainer window before scanning again. Use **Review Plan** and **Dry Run** to see the proposed actions. AutoRetainer must be loaded for the scan to resolve its protection policy.
 
-Dalamud opens a separate MaterialKeeper Settings window. At a standard NPC shop, **Plan → Track a manual vendor sale** records a matching item and gil change after you make the sale yourself.
+Dalamud opens the MaterialKeeper **Settings** tab. At a standard NPC shop, **Plan → Track a manual vendor sale** records a matching item and gil change after you make the sale yourself.
 
 To try assisted retainer withdrawal, enable it in Settings, scan an open retainer, and choose a recommended full stack under **Plan → Assisted retainer withdrawal**. Each withdrawal requires confirmation.
 
@@ -28,7 +28,7 @@ To try an assisted NPC sale, enable **Experimental single-stack vendor sales**, 
 
 With retainer storage open, **Plan → Retainer vendor sale** can sell one recommended full stack from your bags or the selected retainer’s storage.
 
-Use the gear in the main window for Settings. **Scan Only** reuses cached market quotes. **Market → Refresh Prices** requests new quotes. **Inventory → Protected only** shows protected items.
+**Scan Only** reuses cached market quotes. **Market → Refresh Prices** requests new quotes. **Inventory → Protected only** shows protected items.
 
 **Inventory** and **Plan** default to market items first in green, vendor items next in orange, and other decisions in gray. Use **Sort by** to change the order.
 
@@ -39,3 +39,5 @@ Enable **Retainer batches** in Settings. Open and scan the target retainer’s i
 Furnishings have no default protection or crafting-material reserve. Explicit AutoRetainer protections still apply.
 
 With **Retainer batches** enabled, scan an open retainer and use **Sell** or **List** on individual rows. **Plan → Sell and List Recommendations** runs reviewed vendor recommendations first and then lists market items using available slots. Partial vendor recommendations need a free slot for the split.
+
+Use **Review** to open a batch’s review window, deselect any rows, then choose **Run batch**. Minions already learned by the current character can be evaluated for sale.
