@@ -3,7 +3,7 @@
     "Author": "cwharland",
     "Name": "MaterialKeeper",
     "InternalName": "MaterialKeeper",
-    "AssemblyVersion": "0.4.0.0",
+    "AssemblyVersion": "0.4.1.0",
     "Description": "Analyze inventory, protection, vendor value, and Market Board opportunities.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/cwharland/MaterialKeeper-Plugins",
@@ -19,8 +19,8 @@
     "LoadPriority": 0,
     "Punchline": "Inventory economics and liquidation planning.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.4.0/MaterialKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.4.0/MaterialKeeper.zip",
-    "Changelog": "Sell recommended full stacks through the open retainer from player bags or retainer storage."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.4.1/MaterialKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.4.1/MaterialKeeper.zip",
+    "Changelog": "Keep inventory visible after sales, reuse cached quotes, add a Settings gear and a protected-item filter."
   }
 ]
