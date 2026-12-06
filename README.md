@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.9 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.10 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,11 +14,13 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.9/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.10/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
-At the summoning bell, run **Sweep Market Stock** to inspect available retainers and price discovered items. From the retainer list or a retainer window, open **Plan → Sell and list recommendations** and review the batch. MaterialKeeper opens each required retainer panel and verifies each transaction before continuing.
+At the summoning bell, run **Sweep Market Stock** to inspect available retainers and price discovered items. From the retainer list or a retainer window, open **Plan → Sell and list recommendations** and review the batch. MaterialKeeper runs vendor sales first, opens each required retainer panel, and verifies each transaction before continuing. With a free bag slot, approved stock can be staged for another retainer when the original sale list fills.
+
+Choose **Plan → Consolidate market stock** to review moves that combine matching unlisted market stock on one retainer. Consolidation requires a free player bag slot and receiving space.
 
 Run **Scan Only** to inspect your player bags. To scan retainer storage or existing listings, open the corresponding retainer window before scanning again. Use **Review Plan** and **Dry Run** to see the proposed actions. AutoRetainer must be loaded for the scan to resolve its protection policy.
 
