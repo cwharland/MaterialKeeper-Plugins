@@ -1,0 +1,21 @@
+# MaterialKeeper
+
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.1.0 is a read-only test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+
+## Install in Dalamud
+
+1. Open Dalamud Settings with `/xlsettings` and select **Experimental**.
+2. Under **Custom Plugin Repositories**, add this URL, enable the entry, and save.
+
+   ```text
+   https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/pluginmaster.json
+   ```
+
+3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
+4. Open the plugin with `/materialkeeper`.
+
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.1.0/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+
+## Test the first build
+
+Run **Scan Only** to inspect your player bags. To scan retainer storage or existing listings, open the corresponding retainer window before scanning again. Use **Review Plan** and **Dry Run** to see the proposed actions. AutoRetainer must be loaded for the scan to resolve its protection policy.

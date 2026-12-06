@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "cwharland",
+    "Name": "MaterialKeeper",
+    "InternalName": "MaterialKeeper",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Analyze inventory, protection, vendor value, and Market Board opportunities.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/cwharland/MaterialKeeper-Plugins",
+    "Tags": [
+      "inventory",
+      "market",
+      "retainers"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Inventory economics and liquidation planning.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.1.0/MaterialKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.1.0/MaterialKeeper.zip",
+    "Changelog": "Initial read-only build for testing inventory scans, AutoRetainer protection, market valuation, and liquidation previews."
+  }
+]
