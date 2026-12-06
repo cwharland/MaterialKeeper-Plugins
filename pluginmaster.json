@@ -3,7 +3,7 @@
     "Author": "cwharland",
     "Name": "MaterialKeeper",
     "InternalName": "MaterialKeeper",
-    "AssemblyVersion": "0.6.6.0",
+    "AssemblyVersion": "0.6.7.0",
     "Description": "Analyze inventory, protection, vendor value, and Market Board opportunities.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/cwharland/MaterialKeeper-Plugins",
@@ -19,8 +19,8 @@
     "LoadPriority": 0,
     "Punchline": "Inventory economics and liquidation planning.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.6/MaterialKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.6/MaterialKeeper.zip",
-    "Changelog": "Keep market remainders in the listing pool and gather market lots on the selected retainer."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.7/MaterialKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.7/MaterialKeeper.zip",
+    "Changelog": "Scan available retainers and route marketable player stock to matching stacks or spare storage."
   }
 ]
