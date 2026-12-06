@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.13 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.14 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,11 +14,11 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.13/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.14/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
-At the summoning bell, choose **Overview → Sweep and Review Sales**. MaterialKeeper scans available retainers, checks market prices, and returns to the retainer list with a review showing separate vendor and market counts. Once approved, vendor sales run first from their original inventories. With a free bag slot, approved market stock can be staged for another retainer when the original sale list fills. Bulk workflows return to the retainer list when the game is ready. **Sweep Market Stock** moves marketable items from bags into retainer storage. If the game asks to clear retainer buyback when switching retainers, answer the game prompt and the batch will continue.
+At the summoning bell, choose **Overview → Sweep and Review Sales**. MaterialKeeper scans available retainers, checks market prices, and returns to the retainer list with a review showing separate vendor, market, and storage counts. When every sale list is full, the review can offer storage moves for marketable bag stock. Market stock already on retainers stays where it is. Once approved, vendor sales run first from their original inventories. With a free bag slot, approved market stock can be staged for another retainer when the original sale list fills. Bulk workflows return to the retainer list when the game is ready. **Sweep Market Stock** moves marketable items from bags into retainer storage. If the game asks to clear retainer buyback when switching retainers, answer the game prompt and the batch will continue.
 
 Use **Overview → Unclassified retainer stacks** to find unclassified items. Select **Consider for sale** on items you want evaluated, then scan for prices. Remove item rules under **Settings → Inventory cleanup**. In **Inventory Purge**, listings that clear a full retainer slot take priority.
 
