@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.11 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.12 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,11 +14,11 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.11/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.12/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
-At the summoning bell, run **Sweep Market Stock** to inspect available retainers and price discovered items. From the retainer list or a retainer window, open **Plan → Sell and list recommendations** and review the batch. MaterialKeeper runs vendor sales first, opens each required retainer panel, and verifies each transaction before continuing. Vendor stock is sold from its source. Bulk workflows return to the summoning-bell retainer list when the game is ready. With a free bag slot, approved stock can be staged for another retainer when the original sale list fills.
+At the summoning bell, choose **Plan → Sweep and Review Sales**. MaterialKeeper scans available retainers, checks market prices, and returns to the retainer list with a review showing separate vendor and market counts. Once approved, vendor sales run first from their original inventories. With a free bag slot, approved market stock can be staged for another retainer when the original sale list fills. Bulk workflows return to the retainer list when the game is ready. **Sweep Market Stock Across Retainers** moves marketable items from bags into retainer storage.
 
 Choose **Plan → Consolidate market stock** to review moves that combine matching unlisted market stock on one retainer. Consolidation requires a free player bag slot and receiving space.
 
