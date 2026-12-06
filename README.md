@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.1 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.2 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,7 +14,7 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.1/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.2/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
@@ -41,3 +41,5 @@ Furnishings have no default protection or crafting-material reserve. Explicit Au
 With **Retainer batches** enabled, scan an open retainer and use **Sell** or **List** on individual rows. **Plan → Sell and List Recommendations** runs reviewed vendor recommendations first and then lists market items using available slots. Partial vendor recommendations need a free slot for the split.
 
 Use **Review** to open a batch’s review window, deselect any rows, then choose **Run batch**. Minions already learned by the current character can be evaluated for sale.
+
+During a batch, the execution window shows progress and contains the pause and stop controls. Allagan gil pieces appear as **Always sell** unless explicitly protected.
