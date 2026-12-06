@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.12 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.13 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,15 +14,17 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.12/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.13/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
-At the summoning bell, choose **Plan → Sweep and Review Sales**. MaterialKeeper scans available retainers, checks market prices, and returns to the retainer list with a review showing separate vendor and market counts. Once approved, vendor sales run first from their original inventories. With a free bag slot, approved market stock can be staged for another retainer when the original sale list fills. Bulk workflows return to the retainer list when the game is ready. **Sweep Market Stock Across Retainers** moves marketable items from bags into retainer storage.
+At the summoning bell, choose **Overview → Sweep and Review Sales**. MaterialKeeper scans available retainers, checks market prices, and returns to the retainer list with a review showing separate vendor and market counts. Once approved, vendor sales run first from their original inventories. With a free bag slot, approved market stock can be staged for another retainer when the original sale list fills. Bulk workflows return to the retainer list when the game is ready. **Sweep Market Stock** moves marketable items from bags into retainer storage. If the game asks to clear retainer buyback when switching retainers, answer the game prompt and the batch will continue.
+
+Use **Overview → Unclassified retainer stacks** to find unclassified items. Select **Consider for sale** on items you want evaluated, then scan for prices. Remove item rules under **Settings → Inventory cleanup**. In **Inventory Purge**, listings that clear a full retainer slot take priority.
 
 Choose **Plan → Consolidate market stock** to review moves that combine matching unlisted market stock on one retainer. Consolidation requires a free player bag slot and receiving space.
 
-Run **Scan Only** to inspect your player bags. To scan retainer storage or existing listings, open the corresponding retainer window before scanning again. Use **Review Plan** and **Dry Run** to see the proposed actions. AutoRetainer must be loaded for the scan to resolve its protection policy.
+Run **Scan Inventory** to inspect your player bags. To scan retainer storage or existing listings, open the corresponding retainer window before scanning again. Use **Review Plan** and **Dry Run** to see the proposed actions. AutoRetainer must be loaded for the scan to resolve its protection policy.
 
 Dalamud opens the MaterialKeeper **Settings** tab. At a standard NPC shop, **Plan → Track a manual vendor sale** records a matching item and gil change after you make the sale yourself.
 
@@ -32,7 +34,7 @@ To try an assisted NPC sale, enable **Experimental single-stack vendor sales**, 
 
 With retainer storage open, **Plan → Retainer vendor sale** can sell one recommended full stack from your bags or the selected retainer’s storage.
 
-**Scan Only** reuses cached market quotes. **Market → Refresh Prices** requests new quotes. **Inventory → Protected only** shows protected items.
+**Scan Inventory** reuses cached market quotes. **Market → Refresh Prices** requests new quotes. **Inventory → Protected only** shows protected items.
 
 **Inventory** and **Plan** default to market items first in green, vendor items next in orange, and other decisions in gray. Use **Sort by** to change the order.
 
