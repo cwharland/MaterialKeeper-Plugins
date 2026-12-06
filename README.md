@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.7 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.8 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,7 +14,7 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.7/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.8/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
@@ -53,3 +53,5 @@ Enable **Settings → Inventory cleanup → Enable confirmed discard for unusabl
 **Gather Market Lots** moves small marketable stacks to the selected retainer and merges compatible stacks up to the typical lot size.
 
 From the game’s Retainer List, use **Plan → Sweep Market Stock Across Retainers** to inspect available retainers and move marketable player stacks to matching stock or spare storage.
+
+The Market page labels quote sources. A sweep prices the stock it finds after it inspects retainer inventories.
