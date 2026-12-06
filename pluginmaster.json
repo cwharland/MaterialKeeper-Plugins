@@ -3,7 +3,7 @@
     "Author": "cwharland",
     "Name": "MaterialKeeper",
     "InternalName": "MaterialKeeper",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.5.1.0",
     "Description": "Analyze inventory, protection, vendor value, and Market Board opportunities.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/cwharland/MaterialKeeper-Plugins",
@@ -19,8 +19,8 @@
     "LoadPriority": 0,
     "Punchline": "Inventory economics and liquidation planning.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.5.0/MaterialKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.5.0/MaterialKeeper.zip",
-    "Changelog": "Run reviewed retainer vendor, listing, withdrawal, entrust, repricing, and stale-listing recovery batches."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.5.1/MaterialKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.5.1/MaterialKeeper.zip",
+    "Changelog": "Recognize and protect gear turn-ins and untradeable exchange tokens using game shop data."
   }
 ]
