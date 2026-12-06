@@ -1,6 +1,6 @@
 # MaterialKeeper
 
-MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.3 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
+MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidation planning in FFXIV. Version 0.6.4 is a test build. It can scan inventory, check AutoRetainer protection, look up market prices, and preview a liquidation plan.
 
 ## Install in Dalamud
 
@@ -14,7 +14,7 @@ MaterialKeeper is a Dalamud API 15 plugin for inventory economics and liquidatio
 3. Open `/xlplugins`, search for **MaterialKeeper**, and install it.
 4. Open the plugin with `/materialkeeper`.
 
-For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.3/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
+For manual installation, [download the ZIP](https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.4/MaterialKeeper.zip), extract it, and register `MaterialKeeper.dll` in Dalamud’s developer plugin settings.
 
 ## Test the current build
 
@@ -45,3 +45,5 @@ Use **Review** to open a batch’s review window, deselect any rows, then choose
 During a batch, the execution window shows progress and contains the pause and stop controls. Allagan gil pieces appear as **Always sell** unless explicitly protected.
 
 If a combined batch asks you to open the same retainer’s sale list, handle any game prompt and open the list. The approved listings resume when the window is verified.
+
+Market suggestions use observed purchase sizes. Each batch uses your bags and the selected retainer for stock and reserve checks.
