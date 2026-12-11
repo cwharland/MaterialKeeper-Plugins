@@ -3,7 +3,7 @@
     "Author": "cwharland",
     "Name": "MaterialKeeper",
     "InternalName": "MaterialKeeper",
-    "AssemblyVersion": "0.6.17.0",
+    "AssemblyVersion": "0.6.18.0",
     "Description": "Analyze inventory, protection, vendor value, and Market Board opportunities.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/cwharland/MaterialKeeper-Plugins",
@@ -19,8 +19,8 @@
     "LoadPriority": 0,
     "Punchline": "Inventory economics and liquidation planning.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.17/MaterialKeeper.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.17/MaterialKeeper.zip",
-    "Changelog": "Set the required prefix on all MaterialKeeper inventory context-menu actions."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.18/MaterialKeeper.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/versions/0.6.18/MaterialKeeper.zip",
+    "Changelog": "Review a small price cut for unchanged listings, or pull slow listings to bags for vendor review or a seven-day hold."
   }
 ]
